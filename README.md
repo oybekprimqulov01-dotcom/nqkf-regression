@@ -84,4 +84,4 @@ See `CITATION.cff`. Please cite the article once it is published.
 
 ## Contact
 
-Oybek Primqulov, Tashkent University of Information Technologies named after Muhammad al-Khwarizmi, primqulov@tuit.uz
+Oybek Primqulov, Department of Computer Science and Programming, Jizzakh Branch of the National University of Uzbekistan named after Mirzo Ulugbek, primqulov@tuit.uz
