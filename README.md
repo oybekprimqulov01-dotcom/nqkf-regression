@@ -2,7 +2,7 @@
 
 Code, data and raw results for the article
 
-> O. Primqulov, N. Raximov, W. Lee, D. Khasanov, J. Kuvandikov. *Nyström-Approximated Quantum Kernel Forests for Regression: Generalization Bounds, Kernel Concentration and Noise Robustness.* Manuscript submitted for publication, 2026.
+> O. Primqulov,  *Nyström-Approximated Quantum Kernel Forests for Regression: Generalization Bounds, Kernel Concentration and Noise Robustness.* Manuscript submitted for publication, 2026.
 
 The Nyström quantum kernel forest (NQKF) is an ensemble regressor. Each member draws a bootstrap sample and a random subset of `q` input features, estimates a `q`-qubit IQP fidelity kernel against `L` landmarks, projects the landmark matrix onto the positive semi-definite cone and fits a ridge regressor or a regression tree on the resulting Nyström features. All quantum kernels in this repository are computed by classical simulation (state vectors, binomial shot noise, global depolarising noise, and exact density matrices with gate-level noise).
 
