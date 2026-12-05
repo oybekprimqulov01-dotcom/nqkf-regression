@@ -1,5 +1,7 @@
 # Nyström quantum kernel forests for regression
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24862710.svg)](https://doi.org/10.5281/zenodo.24862710)
+
 Code, data and raw results for the article
 
 > *Nyström-Approximated Quantum Kernel Forests for Regression: Generalization Bounds, Kernel Concentration and Noise Robustness.* Manuscript submitted for publication, 2026.
@@ -80,7 +82,9 @@ Code: MIT (see `LICENSE`). Results, tables and figures: CC BY 4.0. Third-party d
 
 ## Citation
 
-See `CITATION.cff`. Please cite the article once it is published.
+Archived version: Primqulov, O. *NQKF: Nyström quantum kernel forests for regression (code, data and results)*, version 1.0.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.24862710
+
+See also `CITATION.cff`. Please cite the article once it is published.
 
 ## Contact
 

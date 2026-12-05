@@ -4,6 +4,7 @@ title: "NQKF: Nyström quantum kernel forests for regression (code, data and res
 version: 1.0.0
 date-released: 2026-12-05
 license: MIT
+doi: 10.5281/zenodo.24862710
 repository-code: "https://github.com/oybekprimqulov01-dotcom/nqkf-regression"
 authors:
   - family-names: Primqulov
