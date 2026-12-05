@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or these results, please cite the article and this archive."
+title: "NQKF: Nyström quantum kernel forests for regression (code, data and results)"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/oybekprimqulov01-dotcom/nqkf-regression"
+authors:
+  - family-names: Primqulov
+    given-names: Oybek
+    email: primqulov@tuit.uz
+    affiliation: "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi"
+  - family-names: Raximov
+    given-names: Nodir
+  - family-names: Lee
+    given-names: Wookey
+  - family-names: Khasanov
+    given-names: Dilmurod
+    affiliation: "Jizzakh Branch of the National University of Uzbekistan named after Mirzo Ulugbek"
+  - family-names: Kuvandikov
+    given-names: Jura
+    affiliation: "Jizzakh Branch of the National University of Uzbekistan named after Mirzo Ulugbek"
+keywords:
+  - quantum machine learning
+  - quantum kernels
+  - Nyström approximation
+  - random forests
+  - regression
