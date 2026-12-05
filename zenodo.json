@@ -1,0 +1,11 @@
+{
+  "title": "NQKF: Nyström quantum kernel forests for regression (code, data and results)",
+  "upload_type": "software",
+  "description": "Simulator, models, experiment scripts, data and raw per-fold results for the article 'Nyström-Approximated Quantum Kernel Forests for Regression: Generalization Bounds, Kernel Concentration and Noise Robustness'. All quantum kernels are computed by classical simulation.",
+  "creators": [
+    {"name": "Primqulov, Oybek", "affiliation": "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi"}
+  ],
+  "license": "MIT",
+  "keywords": ["quantum machine learning", "quantum kernels", "Nyström approximation", "random forests", "regression"],
+  "access_right": "open"
+}
