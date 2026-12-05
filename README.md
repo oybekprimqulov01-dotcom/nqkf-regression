@@ -1,6 +1,6 @@
 # Nyström quantum kernel forests for regression
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24862710.svg)](https://doi.org/10.5281/zenodo.24862710)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24863483.svg)](https://doi.org/10.5281/zenodo.24863483)
 
 Code, data and raw results for the article
 
@@ -82,7 +82,7 @@ Code: MIT (see `LICENSE`). Results, tables and figures: CC BY 4.0. Third-party d
 
 ## Citation
 
-Archived version: Primqulov, O. *NQKF: Nyström quantum kernel forests for regression (code, data and results)*, version 1.0.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.24862710
+Archived version: Primqulov, O. *NQKF: Nyström quantum kernel forests for regression (code, data and results)*, version 1.1.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.24863483
 
 See also `CITATION.cff`. Please cite the article once it is published.
 
