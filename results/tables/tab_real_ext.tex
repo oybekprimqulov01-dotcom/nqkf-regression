@@ -1,0 +1,19 @@
+\begin{table}[h]
+\caption{Real-world benchmark with extended hyper-parameter grids, on the five outer folds of the first repetition: test $R^2$ (mean of five folds) and, in brackets, its change against the original grids on the same folds. Tree ensembles have no grid and are not repeated.}\label{tab:real_ext}
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Model & Nuclear masses & Concrete & Energy (heating) & Airfoil noise & Wine quality (red) & CCPP\\
+\midrule
+KRR-RBF & 0.983 (+0.002) & 0.890 (+0.006) & 0.997 (+0.005) & 0.899 (+0.029) & 0.399 (0.000) & 0.942 (0.000)\\
+QKRR & 0.977 (+0.001) & 0.876 (+0.007) & 0.995 (+0.002) & 0.826 (+0.013) & 0.387 (0.000) & 0.940 (0.000)\\
+PQK-KRR & 0.987 (+0.003) & 0.898 (+0.003) & 0.998 (+0.007) & 0.913 (+0.074) & 0.405 (0.000) & 0.942 (0.000)\\
+NysQKRR $L=256$ & 0.978 (+0.007) & 0.862 (+0.005) & 0.992 (+0.001) & 0.798 (+0.008) & 0.386 (0.000) & 0.940 (0.000)\\
+NRF-R & 0.958 (+0.009) & 0.831 (+0.005) & 0.952 (+0.004) & 0.784 (+0.024) & 0.382 (0.000) & 0.941 (0.000)\\
+NQKF-R & 0.955 (+0.002) & 0.821 (+0.008) & 0.959 (+0.007) & 0.737 (+0.014) & 0.386 (-0.003) & 0.939 (0.000)\\
+NQKF-T & 0.964 (+0.002) & 0.823 (+0.001) & 0.981 (+0.005) & 0.901 (+0.006) & 0.459 (+0.011) & 0.947 (+0.001)\\
+NQKF-H & 0.973 (+0.001) & 0.862 (+0.005) & 0.989 (0.000) & 0.915 (+0.003) & 0.456 (+0.001) & 0.948 (+0.001)\\
+\bottomrule
+\end{tabular}
+\end{table}

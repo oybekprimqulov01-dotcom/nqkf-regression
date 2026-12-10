@@ -1,0 +1,18 @@
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:   22.0s
+[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed:  1.7min
+[Parallel(n_jobs=2)]: Done 158 tasks      | elapsed:  7.1min
+[Parallel(n_jobs=2)]: Done 165 out of 165 | elapsed:  7.2min finished
+landmarks  bootstrap    oob
+dataset                    
+airfoil        0.699  0.698
+ccpp           0.939  0.939
+concrete       0.790  0.790
+diabetes       0.462  0.463
+energy         0.946  0.946
+friedman1      0.864  0.862
+friedman2      0.868  0.868
+friedman3      0.652  0.652
+nuclear        0.944  0.945
+qteacher       0.901  0.902
+wine           0.390  0.391

@@ -102,7 +102,12 @@ class NystromForestRegressor(BaseEstimator, RegressorMixin):
             boot = rng.integers(0, N, N)
             S = np.sort(rng.choice(n, size=q, replace=False))
             Xb = X[boot][:, S]
-            uniq = np.unique(Xb, axis=0)
+            if self.landmark == "oob":
+                # landmarks from out-of-bag points only: independent of the sample the member is fitted on
+                oob = np.setdiff1d(np.arange(N), boot)
+                uniq = np.unique(X[oob][:, S], axis=0)
+            else:
+                uniq = np.unique(Xb, axis=0)
             L = min(self.n_landmarks, len(uniq))
             Z = uniq[self._pick_landmarks(uniq, L, rng)]
             ker = self._make_kernel(rng)

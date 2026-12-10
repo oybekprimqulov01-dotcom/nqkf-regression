@@ -1,10 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software or these results, please cite this archive and the accompanying article once it is published."
 title: "NQKF: Nyström quantum kernel forests for regression (code, data and results)"
-version: 1.1.0
-date-released: 2026-12-05
+version: 1.2.0
+date-released: 2026-12-07
 license: MIT
-doi: 10.5281/zenodo.24863483
 repository-code: "https://github.com/oybekprimqulov01-dotcom/nqkf-regression"
 authors:
   - family-names: Primqulov

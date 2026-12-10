@@ -16,4 +16,6 @@ for ds in nuclear concrete energy airfoil wine ccpp; do
   python "$C/exp_real.py" "e15_real_$ds.csv" "$ds"
 done
 NQKF_RESULTS=. python "$C/make_tab_real.py"
+python "$C/exp_real_ext.py" e16_real_extgrid.csv nuclear wine concrete energy airfoil ccpp
+python "$C/exp_landmark.py" e17_landmark.csv
 echo "done"

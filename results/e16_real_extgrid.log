@@ -1,0 +1,81 @@
+jobs 30
+nuclear 1 done
+nuclear 0 done
+nuclear 2 done
+nuclear 3 done
+nuclear 4 done
+wine 0 done
+wine 1 done
+wine 2 done
+wine 3 done
+wine 4 done
+concrete 0 done
+concrete 1 done
+concrete 2 done
+concrete 3 done
+concrete 4 done
+energy 0 done
+energy 1 done
+energy 2 done
+energy 3 done
+energy 4 done
+airfoil 0 done
+airfoil 1 done
+airfoil 2 done
+airfoil 3 done
+airfoil 4 done
+ccpp 0 done
+ccpp 1 done
+ccpp 2 done
+ccpp 3 done
+ccpp 4 done
+                         mean    std
+dataset  model                      
+airfoil  KRR-RBF        0.899  0.011
+         NQKF-H         0.915  0.017
+         NQKF-R         0.737  0.027
+         NQKF-T         0.901  0.017
+         NRF-R          0.784  0.025
+         NysQKRR L=256  0.798  0.024
+         PQK-KRR        0.913  0.006
+         QKRR           0.826  0.023
+ccpp     KRR-RBF        0.942  0.012
+         NQKF-H         0.948  0.010
+         NQKF-R         0.939  0.012
+         NQKF-T         0.947  0.011
+         NRF-R          0.941  0.012
+         NysQKRR L=256  0.940  0.012
+         PQK-KRR        0.942  0.012
+         QKRR           0.940  0.012
+concrete KRR-RBF        0.890  0.006
+         NQKF-H         0.862  0.022
+         NQKF-R         0.821  0.020
+         NQKF-T         0.823  0.022
+         NRF-R          0.831  0.013
+         NysQKRR L=256  0.862  0.014
+         PQK-KRR        0.898  0.010
+         QKRR           0.876  0.014
+energy   KRR-RBF        0.997  0.001
+         NQKF-H         0.989  0.003
+         NQKF-R         0.959  0.007
+         NQKF-T         0.981  0.003
+         NRF-R          0.952  0.007
+         NysQKRR L=256  0.992  0.002
+         PQK-KRR        0.998  0.000
+         QKRR           0.995  0.001
+nuclear  KRR-RBF        0.983  0.010
+         NQKF-H         0.973  0.007
+         NQKF-R         0.955  0.008
+         NQKF-T         0.964  0.009
+         NRF-R          0.958  0.006
+         NysQKRR L=256  0.978  0.004
+         PQK-KRR        0.987  0.006
+         QKRR           0.977  0.013
+wine     KRR-RBF        0.399  0.044
+         NQKF-H         0.456  0.039
+         NQKF-R         0.386  0.053
+         NQKF-T         0.459  0.045
+         NRF-R          0.382  0.044
+         NysQKRR L=256  0.386  0.063
+         PQK-KRR        0.405  0.041
+         QKRR           0.387  0.064

@@ -57,9 +57,12 @@ for ds in nuclear concrete energy airfoil wine ccpp; do
   python ../code/exp_real.py e15_real_$ds.csv $ds           # real-world benchmark
 done
 NQKF_RESULTS=. python ../code/make_tab_real.py
+python ../code/exp_real_ext.py e16_real_extgrid.csv nuclear wine concrete energy airfoil ccpp   # extended grids (v1.2.0)
+python ../code/exp_landmark.py e17_landmark.csv            # out-of-bag landmarks (v1.2.0)
+python ../code/analyze_ext.py                               # e16_summary.csv, tables/tab_real_ext.tex
 ```
 
-`scripts/reproduce.sh` runs the same sequence. On a two-core machine the full set takes several hours; the main benchmark takes about fifteen minutes and the real-world benchmark about one hour. Seeds are fixed, so the CSV files should match those in `results/` up to floating-point differences between library versions.
+`scripts/reproduce.sh` runs the same sequence. On a two-core machine the full set takes several hours; the main benchmark takes about fifteen minutes, the real-world benchmark about one hour, its extended-grid repetition about two hours and the landmark check about ten minutes. Seeds are fixed, so the CSV files should match those in `results/` up to floating-point differences between library versions.
 
 ## Data
 
@@ -82,7 +85,7 @@ Code: MIT (see `LICENSE`). Results, tables and figures: CC BY 4.0. Third-party d
 
 ## Citation
 
-Archived version: Primqulov, O. *NQKF: Nyström quantum kernel forests for regression (code, data and results)*, version 1.1.0. Zenodo, 2026. https://doi.org/10.5281/zenodo.24863483
+Archived version: Primqulov, O. *NQKF: Nyström quantum kernel forests for regression (code, data and results)*, version 1.2.0. Zenodo, 2026 (version 1.1.0: https://doi.org/10.5281/zenodo.24863483)
 
 See also `CITATION.cff`. Please cite the article once it is published.
 
